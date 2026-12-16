@@ -7,7 +7,7 @@
 @font-face{font-family:"Plex Ar";font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2")}@font-face{font-family:"Plex Ar";font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2")}@font-face{font-family:"Plex Ar";font-weight:700;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2")}@font-face{font-family:"Amiri";font-weight:400;font-display:swap;src:url(fonts/amiri-arabic-400-normal.woff2) format("woff2")}
 :root{color-scheme:light;--x_plaster:url(img/x_plaster.webp);--x_paper:url(img/x_paper.webp);--x_marble:url(img/x_marble.webp);--x_velvet:url(img/x_velvet.webp);--x_parquet:url(img/x_parquet.webp);--x_sand:url(img/x_sand.webp);--c_shadow:url(img/c_shadow.webp);--fp:url(img/fp.webp);--iv:#f5eee0;--iv2:#e9dcc3;--em:#0c4a38;--dk:#07332a;--go:#c9a467;--gd:#80602a;--ink:#1d2b25;--ga:#6d2116}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}
-body{margin:0;background:var(--iv);color:var(--ink);font:17px/1.75 "Segoe UI","Plex Ar",Tahoma,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--iv);color:var(--ink);font:17px/1.75 "Plex Ar","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
 h1,h2,h3,p{margin:0}h1,h2{line-height:1.25;font-weight:700;text-wrap:balance}h2{font-size:clamp(30px,5vw,46px)}h3{font-size:20px;line-height:1.5}
 img{max-width:100%;display:block}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;min-height:44px}
 :focus-visible{outline:3px solid var(--go);outline-offset:3px}
@@ -338,7 +338,7 @@ const fam=()=>{$('#fv').innerHTML=FV.map((t,i)=>`<button data-i="${i}" class="${
 $('#fv').onclick=e=>{const b=e.target.closest('button');if(b){S.fv=+b.dataset.i;S.fh=-1;save();fam()}};$('#fh').onclick=e=>{const b=e.target.closest('button');if(b){S.fh=+b.dataset.i;save();fam();tone(523,784)}};D.w7=()=>{pl();fam()};
 
 // card
-const cv=document.createElement('canvas');cv.width=1080;cv.height=1440;const FF='"Segoe UI","Plex Ar",Tahoma,sans-serif';
+const cv=document.createElement('canvas');cv.width=1080;cv.height=1440;const FF='"Plex Ar","Segoe UI",Tahoma,sans-serif';
 const pics={},pic=n=>pics[n]||(pics[n]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(document.createElement('canvas'));i.src=IMG[n]}));const star=(c,x,y,r)=>{c.beginPath();for(let i=0;i<16;i++){const a=Math.PI*i/8,q=i%2?r*.765:r;c.lineTo(x+q*Math.cos(a),y+q*Math.sin(a))}c.closePath()};
 const draw=async name=>{try{await Promise.all(['700 60px "Plex Ar"','400 40px "Plex Ar"'].map(f=>document.fonts.load(f,'نزاهة')))}catch(e){}const c=cv.getContext('2d');c.setTransform(1,0,0,1,0,0);c.fillStyle='#0c4a38';c.fillRect(0,0,1080,1440);const[tx,tp,tf]=await Promise.all(['x_velvet','x_paper','fp'].map(pic));const pat=(i,x=0)=>{const p=c.createPattern(i,'repeat');return p};c.fillStyle=pat(tx);c.fillRect(0,0,1080,1440);
  c.strokeStyle='#c9a46733';c.lineWidth=2;for(let y=0;y<=1440;y+=90)for(let x=0;x<=1080;x+=90){star(c,x,y,44);c.stroke()}
