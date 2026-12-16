@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="description" content="معرض افتراضي تفاعلي عن قيمة النزاهة"><meta property="og:title" content="نزاهتي… هويتي"><meta property="og:description" content="قيمٌ نؤمن بها… ومواقفٌ نُثبتها. معرض افتراضي تفاعلي."><meta property="og:image" content="https://ethraa-wa-athar.github.io/nazahati/img/og.jpg"><meta property="og:url" content="https://ethraa-wa-athar.github.io/nazahati/"><link rel="icon" href="img/icon.png"><link rel="preload" as="image" href="img/hero.webp">
+<title>نزاهتي… هويتي</title>
+<meta name="claude:search" content="معرض افتراضي تفاعلي عن قيمة النزاهة لطالبات المرحلة المتوسطة. تتجول الطالبة في سبعة أجنحة على خريطة متحف، وتلعب لعبة قرارات وألغاز مفاتيح تفتح صندوقًا ذهبيًا، ثم تحصل على بطاقة سفيرة النزاهة. ألوانه عاجية وزمردية وذهبية. Virtual museum, integrity gallery, school values game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Plex Ar";font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2")}@font-face{font-family:"Plex Ar";font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2")}@font-face{font-family:"Plex Ar";font-weight:700;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2")}@font-face{font-family:"Amiri";font-weight:400;font-display:swap;src:url(fonts/amiri-arabic-400-normal.woff2) format("woff2")}
+:root{color-scheme:light;--x_plaster:url(img/x_plaster.webp);--x_paper:url(img/x_paper.webp);--x_marble:url(img/x_marble.webp);--x_velvet:url(img/x_velvet.webp);--x_parquet:url(img/x_parquet.webp);--x_sand:url(img/x_sand.webp);--c_shadow:url(img/c_shadow.webp);--fp:url(img/fp.webp);--iv:#f5eee0;--iv2:#e9dcc3;--em:#0c4a38;--dk:#07332a;--go:#c9a467;--gd:#80602a;--ink:#1d2b25;--ga:#6d2116}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--iv);color:var(--ink);font:17px/1.75 "Segoe UI","Plex Ar",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.25;font-weight:700;text-wrap:balance}h2{font-size:clamp(30px,5vw,46px)}h3{font-size:20px;line-height:1.5}
+img{max-width:100%;display:block}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;min-height:44px}
+:focus-visible{outline:3px solid var(--go);outline-offset:3px}
+.btn{background:var(--go);color:#20170a;font-weight:700;padding:10px 26px;border-radius:999px;box-shadow:0 6px 18px #0003;transition:transform .2s,background .2s}.btn:hover{background:#dab97f;transform:translateY(-2px)}
+.ghost{border:1.5px solid currentColor;padding:8px 22px;border-radius:999px;font-weight:600}
+.view{display:none;min-height:100svh}.view.on{display:block;animation:in .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:scale(.965)}}
+.wrap{max-width:1180px;margin:auto;padding-inline:clamp(16px,4vw,44px)}
+.room{padding-top:92px}.lead{max-width:60ch}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#bar{position:fixed;inset:0 0 auto;z-index:20;display:none;align-items:center;gap:10px;padding:8px clamp(12px,3vw,28px);background:#07332af0;color:var(--iv);height:60px}
+#bar.on{display:flex}#snd{display:grid;place-items:center}#snd[aria-pressed=true] .of,#snd[aria-pressed=false] .o{display:none}#bar b{flex:1;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar button{padding:0 14px;border-radius:999px;border:1px solid #ffffff3d;font-size:15px;white-space:nowrap}
+#mini{display:grid;grid-template-columns:11px 11px;gap:2px;padding:5px 10px!important;align-content:center}
+#mini i{height:7px;background:#ffffff38;border-radius:1px}#mini i.v{background:var(--go)}#mini i.c{outline:1.5px solid #fff}#mini i:first-child{grid-column:1/3}
+#plan{position:fixed;top:66px;inset-inline-end:12px;z-index:21;background:var(--dk);color:var(--iv);padding:14px;border-radius:14px;width:min(310px,calc(100vw - 24px));box-shadow:0 20px 50px #0007}
+#plan div{display:grid;grid-template-columns:1fr 1fr;gap:6px}#plan button{background:#ffffff14;border-radius:6px;min-height:58px;font-size:14px;line-height:1.4;padding:6px}
+#plan button.v{background:#c9a46738}#plan button.c{outline:2px solid var(--go)}#plan button:first-child{grid-column:1/3}#plan p{font-size:14px;margin-bottom:8px}
+</style>
+<header id="bar"><button id="back">الخريطة</button><b id="where"></b><button id="snd" aria-pressed="false" aria-label="المؤثرات الصوتية"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="of" d="M17 9.5l5 5M22 9.5l-5 5"/><path class="o" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></button><button id="mini" aria-label="الخريطة المصغرة والتقدم" aria-expanded="false"></button></header>
+<nav id="plan" hidden aria-label="الخريطة المصغرة"></nav>
+
+<style>
+#v-home{position:relative;height:100svh;min-height:560px;overflow:hidden;background:var(--dk);color:var(--iv)}
+#v-home>img{position:absolute;inset:-2%;width:104%;max-width:none;height:104%;object-fit:cover;object-position:50% 45%;transition:transform 2.6s cubic-bezier(.5,0,.3,1)}
+#dark{position:absolute;inset:0;background:linear-gradient(#05261fd9,#05261fc4 45%,#05261ff0);-webkit-mask:radial-gradient(circle 190px at var(--x,50%) var(--y,30%),#0000 20%,#000 100%);mask:radial-gradient(circle 190px at var(--x,50%) var(--y,30%),#0000 20%,#000 100%);transition:opacity 1.2s}
+#v-home .txt{position:absolute;inset:auto 0 0;padding:0 clamp(18px,6vw,80px) clamp(20px,4vh,44px);display:grid;gap:12px;justify-items:start;transition:opacity .6s;text-shadow:0 2px 14px #03201a}
+#v-home h1{font-size:clamp(44px,9vw,92px);line-height:1.15}#v-home .q{font-size:clamp(19px,3vw,28px);font-weight:600;color:#f1dcb4}
+#v-home .cr{font-size:14px;line-height:1.7;opacity:.92}
+#v-home .two{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .8s .7s;font-size:clamp(24px,4.4vw,42px);font-weight:700;line-height:1.6;color:#fff;text-shadow:0 2px 24px #042019,0 0 60px #042019}
+#v-home.go>img{transform:scale(2.3)}#v-home.go #dark,#v-home.go .txt{opacity:0}#v-home.go .two{opacity:1}#v-home .two{background:radial-gradient(closest-side,#07332af2 35%,#07332a99 75%,#07332a55)}
+</style>
+<main>
+<section class="view on" id="v-home"><img src="img/hero.webp" alt="قاعة متحف مضيئة تنتهي ببوابة مقوسة ذهبية"><div id="dark"></div>
+<div class="txt"><p class="q">حين لا يراكِ أحد… تظهر حقيقة قيمكِ.</p><h1>نزاهتي… هويتي</h1><p>قيمٌ نؤمن بها… ومواقفٌ نُثبتها. حرّكي الضوء بإصبعكِ واكتشفي القاعة.</p><button class="btn" id="start">ابدئي رحلة النزاهة</button><p class="cr">المتوسطة الثالثة والسبعون – جدة<br>إعداد وتنفيذ: المعلمة دلال صلاح</p></div>
+<p class="two">النزاهة ليست موقفًا عابرًا،<br>بل قيمة ترافقنا في اختياراتنا.</p></section>
+
+<style>
+#v-map{background:#d9ccb4}#v-map .g{display:grid;gap:22px;padding-block:78px 40px;align-items:center}
+#mapbox{position:relative;max-width:min(680px,calc((100svh - 110px)*.8));min-width:min(100%,430px);width:100%;margin:auto;aspect-ratio:4/5;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px #4a36144d}
+#mapbox img{width:100%;height:100%;object-fit:cover}
+#mapbox button{position:absolute;transform:translate(-50%,-50%);width:38%;height:12.5%;display:grid;place-items:end center;border-radius:10px;transition:background .2s}#mapbox button.w7{width:80%}
+#mapbox button:hover{background:#fff3}#mapbox span{background:#07332aeb;color:#fff;font-weight:600;font-size:clamp(13px,2vw,15px);line-height:1.3;padding:5px 10px;border-radius:999px;white-space:nowrap}
+#mapbox button.v span{background:var(--go);color:#20170a}#mapbox button.v span::after{content:" ✓"}
+#side{display:grid;gap:14px}#steps{display:grid;gap:8px;list-style:none;margin:0;padding:0}#steps button{width:100%;text-align:start;display:flex;gap:12px;align-items:center;background:#f5eee0;padding:10px 16px;border-radius:12px}
+#steps i{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--gd);font-style:normal;display:grid;place-items:center;font-size:15px;line-height:1}#steps .d i{background:var(--em);border-color:var(--em);color:#fff}#steps b{display:block;line-height:1.5}#steps small{font-size:14px;line-height:1.5;display:block}
+@media(min-width:900px){#v-map .g{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px}}
+</style>
+<section class="view" id="v-map"><div class="wrap g"><div id="mapbox"><img data-i="tomap" alt="مجسم من الأعلى لمعرض من سبعة أجنحة"></div>
+<div id="side"><h2>إلى أين تأخذكِ خطوتكِ؟</h2><p>الأجنحة كلها مفتوحة، وادخلي من حيث شئتِ. ثلاث محطات تمنحكِ بطاقة «سفيرة النزاهة»، والبقية لمن تحب الاستكشاف.</p><ul id="steps"></ul><button class="btn" id="tocard" style="justify-self:start">بطاقة سفيرة النزاهة</button></div></div></section>
+
+<style>
+#v-w1.on{display:flex;flex-direction:column}#v-w1>.wrap{width:100%}#wall{flex:1}#v-w1{background:linear-gradient(#efe6d4 0 74%,#cdbb9a 74% 74.6%,#b9a580 74.6%)}
+#wall{display:flex;gap:clamp(34px,7vw,96px);overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(8vw,24px) 46px;align-items:center;perspective:1100px;scrollbar-width:thin}
+#wall>*{flex:none;scroll-snap-align:center}
+#wall .eng{width:min(74vw,330px);font-size:27px;line-height:1.6;font-weight:700;color:var(--gd);text-shadow:0 1px 0 #fff}#wall .eng small{display:block;font-size:16px;font-weight:400;color:var(--ink);margin-top:12px;text-shadow:none;line-height:1.8}
+#wall button{width:var(--w);padding:0;text-align:center;will-change:transform}#wall button:nth-child(odd){margin-top:34px}
+.fr{display:block;border:12px solid #b98f4f;border-image:linear-gradient(135deg,#e6cb94,#a57a3a 40%,#dcbc80 60%,#8c652c) 1;box-shadow:0 26px 34px -10px #3a2a1290,0 4px 10px #3a2a1250,inset 0 0 0 1px #0005}
+#wall span{display:inline-block;margin-top:20px;background:#fffaf0;padding:3px 18px;box-shadow:0 2px 6px #0003;font-weight:700}#wall .s span{background:var(--em);color:#fff}
+.nav{display:flex;gap:10px;align-items:center;justify-content:center;padding-bottom:40px;flex-wrap:wrap}.nav .ghost{background:var(--iv)}
+dialog{border:0;padding:0;background:none;color:var(--ink);width:min(940px,calc(100vw - 24px));max-width:none;max-height:calc(100svh - 24px);overflow:auto}dialog::backdrop{background:#04211be0}
+#art .in{display:grid;background:var(--iv);border-radius:8px;overflow:hidden}#art .tx{padding:26px clamp(20px,4vw,40px) 30px;display:grid;gap:12px;align-content:center;justify-items:start}
+.flip{perspective:1400px;background:#e0d2b5;padding:22px;display:grid;place-items:center}.flip>div{position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.8,.3,1);width:min(100%,300px)}.flip.f>div{transform:rotateY(180deg)}
+.flip .fr,.flip p{backface-visibility:hidden;-webkit-backface-visibility:hidden}.flip p{position:absolute;inset:0;transform:rotateY(180deg);background:var(--em);border:12px solid #a57a3a;color:#f6e4bf;display:grid;place-items:center;text-align:center;padding:18px;font-size:25px;font-weight:700;line-height:1.6}
+@media(min-width:760px){#art .in{grid-template-columns:1fr 1fr}}
+</style>
+<section class="view room" id="v-w1"><div class="wrap"><h2>بوابة القيم</h2><p class="lead">ست لوحات، وخلف كل لوحة عبارة لا تظهر إلا لمن تقلبها. مرّري، ثم المسي لوحة.</p></div>
+<div class="floor"></div><div id="wall" tabindex="0" aria-label="جدار اللوحات"></div><div class="nav"><button class="ghost" id="wp">السابقة</button><b id="wc"></b><button class="ghost" id="wn">التالية</button></div></section>
+<dialog id="art"><div class="in"><div class="flip"><div><img class="fr" alt=""><p></p></div></div><div class="tx"><h2></h2><p class="m"></p><p class="e"></p><button class="btn" id="fl">اقلبي اللوحة</button><button class="ghost x">عودة إلى الجدار</button></div></div></dialog>
+
+<style>
+#v-w2{background:var(--em);color:var(--iv)}#mos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-block:22px 0}
+#mos button{position:relative;padding:0;overflow:hidden;grid-column:span 3;aspect-ratio:1/1}#mos button:nth-child(1),#mos button:nth-child(6){grid-column:span 6;aspect-ratio:16/10}
+#mos img{width:100%;height:100%;object-fit:cover;transition:transform .8s}#mos button:hover img{transform:scale(1.06)}
+#mos span{position:absolute;inset:auto 0 0;padding:34px 14px 8px;text-align:start;font-weight:700;font-size:clamp(16px,2.3vw,21px);line-height:1.5;background:linear-gradient(#0000,#03201af0)}#mos .s span::after{content:" ✓";color:#f0cf94}
+@media(min-width:760px){#mos{grid-auto-rows:min(36vw,430px)}#mos button:nth-child(n){grid-column:span 3;aspect-ratio:auto}#mos button:nth-child(1),#mos button:nth-child(6){grid-column:span 4}#mos button:nth-child(2),#mos button:nth-child(5){grid-column:span 2}}
+#dig{background:#efe4cc;color:var(--ink);padding-block:44px 60px}#dig .wrap{display:grid;gap:26px}#dig dl{margin:0;display:grid;gap:0}#dig dt{font-weight:700;font-size:19px;padding-top:14px;border-top:1px solid #b79c6a}#dig dd{margin:0 0 14px}
+@media(min-width:820px){#dig .wrap{grid-template-columns:1fr 1.5fr}#dig dl{grid-template-columns:1fr 1.6fr}#dig dd{border-top:1px solid #b79c6a;padding-top:14px}}
+#pho .in{position:relative;background:var(--dk);color:var(--iv);border-radius:8px;overflow:hidden}#pho img{width:100%;max-height:44svh;object-fit:cover}#pho .tx{padding:22px clamp(18px,4vw,40px) 28px;display:grid;gap:12px;justify-items:start}#pho .qq{font-size:22px;font-weight:700;color:#f1d9a9;line-height:1.6}#pho .an{border-top:1px solid #ffffff40;padding-top:12px}
+#pho .r{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+<section class="view room" id="v-w2"><div class="wrap"><h2>النزاهة في حياتنا</h2><p class="lead">ست صور من يومكِ. المسي صورة، واقرئي موقفها، وأجيبي عن سؤالها بينكِ وبين نفسكِ.</p></div><div id="mos"></div>
+<div id="dig" class="orn"><div class="wrap"><div><h2>وخلف الشاشة أيضًا</h2><p>النزاهة الرقمية هي النزاهة نفسها، في مكان لا يراكِ فيه أحد.</p><img class="deco" data-i="c_books" alt=""></div><dl><dt>أعمال غيركِ</dt><dd>لا تنسخيها وتنسبيها إلى نفسكِ.</dd><dt>المصادر</dt><dd>اذكري من أين أخذتِ المعلومة أو الصورة.</dd><dt>الذكاء الاصطناعي</dt><dd>استعيني به لتفهمي، لا ليحل محلكِ، ووضّحي كيف استخدمتِه.</dd><dt>الخصوصية</dt><dd>استأذني قبل نشر صورة زميلتكِ أو رسالتها.</dd><dt>الأخبار</dt><dd>تحققي قبل أن تعيدي الإرسال، فما لا تثقين بصحته لا تنشريه.</dd></dl></div></div></section>
+<dialog id="pho"><div class="in"><img alt=""><div class="tx"><h3></h3><p class="st"></p><p class="qq"></p><p class="an" hidden></p><div class="r"><button class="btn" id="an">فكّرتُ، أريني التوضيح</button><button class="ghost x">عودة إلى الصور</button></div></div></div></dialog>
+
+<style>
+#v-w3{position:relative;background:#241510;color:#fff;min-height:100svh}#v-w3>img{position:absolute;inset:0;width:100%;height:min(62svh,620px);object-fit:cover;object-position:50% 60%;-webkit-mask:linear-gradient(#000 45%,#0000);mask:linear-gradient(#000 45%,#0000)}
+#dec{position:relative;max-width:860px;padding-block:min(21svh,190px) 48px}#dec h2{text-shadow:0 2px 20px #000,0 0 40px #000}
+#dots{display:flex;gap:6px;margin-block:12px}#dots i{flex:1;height:6px;border-radius:3px;background:#ffffff45}#dots i.d{background:var(--go)}#dots i.c{background:#fff}
+#sit{background:#321812f5;border-radius:16px;padding:22px clamp(16px,3.5vw,34px) 26px;display:grid;gap:14px}#sit .s{font-size:clamp(21px,3vw,27px);font-weight:700;line-height:1.6}
+#ops{display:grid;gap:9px}#ops button{text-align:start;background:#fbf3e4;color:#2a1610;border-radius:10px;padding:11px 18px;line-height:1.6;transition:transform .15s,background .2s}#ops button:hover:not(:disabled){background:#fff;transform:translateX(-5px)}
+#ops button:disabled{background:#ffffff1f;color:#f3ddd0}#ops button.ok{background:#e0bf83;color:#20120a;font-weight:700}
+#fb{border-inline-start:0;background:#ffffff14;border-radius:10px;padding:12px 18px}#fb b{color:#f3cf90}.ln{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+@media(min-width:760px){#ops{grid-template-columns:1fr 1fr}}
+</style>
+<section class="view" id="v-w3"><img data-i="corridor" alt="ممر مدرسة خالٍ وعلى أرضه محفظة"><div class="wrap" id="dec"><h2>ماذا لو لم يركِ أحد؟</h2><div id="dots"></div><div id="sit"></div></div></section>
+
+<style>
+#v-w4{background:#062b23;color:var(--iv);min-height:100svh}#vault{position:relative;max-width:min(820px,76svh);margin:4px auto 0;aspect-ratio:4/3;-webkit-mask:radial-gradient(closest-side,#000 72%,#0000);mask:radial-gradient(closest-side,#000 72%,#0000)}
+#vault img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.4s}#vault .o{opacity:0}#vault.op .o{opacity:1}
+#keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:-34px;position:relative}#keys button{background:#0d4536;border:1px solid #c9a46780;border-radius:14px;padding:12px 8px;display:grid;justify-items:center;gap:2px;line-height:1.5;transition:transform .2s}#keys button:hover{transform:translateY(-4px)}#keys svg{width:84px;height:40px;color:#ffffff47}#keys .g{background:#c9a467;color:#20170a}#keys .g svg{color:#4b3410}#keys small{font-size:14px}
+#puz{background:#f5eee0;color:var(--ink);border-radius:16px;padding:22px clamp(16px,3.5vw,34px) 28px;margin-top:22px;display:grid;gap:14px;scroll-margin-top:74px}#puz .m{min-height:30px;font-weight:600;color:var(--gd)}
+.two2{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:10px}.two2>div{display:grid;gap:8px;align-content:start}.op{background:#fff;border:1.5px solid #bfa779;border-radius:10px;padding:9px 12px;line-height:1.5;text-align:center;width:100%;min-height:62px}.op.sel{background:var(--em);color:#fff}.op.ok{background:#d9c08d;border-color:#a98747}.op:disabled{cursor:default}
+#spot{position:relative;max-width:660px;width:100%;margin:auto;border-radius:10px;overflow:hidden}#spot button{position:absolute;transform:translate(-50%,-50%);border-radius:50%;min-height:0}#spot button.n{outline:4px solid #e3b65a;background:#ffe9a340}
+.ord{display:grid;gap:16px}#slots{display:grid;gap:8px}#slots button{display:flex;gap:12px;align-items:center;text-align:start;border:1.5px dashed #a98747;border-radius:10px;padding:8px 14px;min-height:52px;width:100%}#slots b{font-size:22px;color:var(--gd)}
+#gold:not([hidden])+#keys{margin-top:14px}#gold{text-align:center;padding:0;margin-top:-20px;position:relative;font-size:clamp(28px,5vw,44px);font-weight:700;color:#f3d79f}
+@media(min-width:760px){#keys{grid-template-columns:repeat(4,minmax(0,1fr))}.ord{grid-template-columns:1fr 1fr}}
+</style>
+<section class="view room" id="v-w4"><div class="wrap" style="padding-bottom:60px"><h2>شفرة النزاهة</h2><p class="lead" id="w4t">أربعة ألغاز قصيرة، وكل لغز يمنحكِ مفتاحًا. ابدئي بأي مفتاح يعجبكِ.</p><div id="vault"><img data-i="chest0" alt="صندوق خشبي مغلق بأحزمة ذهبية"><img class="o" data-i="chest1" alt="الصندوق مفتوح ويشع منه ضوء ذهبي"></div><p id="gold" hidden>النزاهة مفتاح الثقة</p><div id="keys"></div><div id="puz" hidden></div></div></section>
+
+<style>
+#v-w5{background:#f3ead8}#isl{display:grid}#isl>img{width:100%;height:56svh;object-fit:cover;object-position:50% 42%}
+#isl article{padding:clamp(22px,3vw,34px) 0;border-top:1px solid #c5ab78}#isl article:first-of-type{border:0}
+#isl blockquote{margin:0;font:400 clamp(26px,3.4vw,38px)/2 "Amiri",serif;color:var(--em)}#isl cite{font-style:normal;font-size:15px;color:var(--gd);font-weight:600}
+@media(min-width:900px){#isl{grid-template-columns:1fr 1.15fr}#isl>img{height:calc(100svh - 60px);position:sticky;top:60px}}#v-w5.room{padding-top:60px}
+</style>
+<section class="view room" id="v-w5"><div id="isl"><div class="pic"><img data-i="niche" alt="قوس ذهبي تزينه نجوم هندسية خضراء وفوانيس مضيئة"></div><div class="wrap" style="padding-block:30px 60px"><h2>النزاهة في الإسلام</h2>
+<article><p>قال الله تعالى:</p><blockquote>﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا﴾</blockquote><cite>[النساء: ٥٨]</cite><p>كتاب استعرتِه، وسرٌّ ائتمنتكِ عليه زميلتكِ، ودورٌ كُلّفتِ به: كلها أمانات تُؤدّى إلى أهلها.</p></article>
+<article><p>وقال تعالى:</p><blockquote>﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ﴾</blockquote><cite>[التوبة: ١١٩]</cite><p>الصدق في عذر الغياب، وفي نقل الكلام بين الصديقات، وفي الاعتراف بالخطأ قبل أن يُكتشف.</p></article>
+<article><p>وقال رسول الله ﷺ:</p><blockquote>«مَنْ غَشَّنَا فَلَيْسَ مِنَّا»</blockquote><cite>رواه مسلم</cite><p>الغش في الاختبار، أو في مشروع نُسب إلى غير صاحبته، يُفقد الثقة قبل أن يمنح درجة.</p></article></div></div></section>
+
+<style>
+#v-w6{background:#ecd9b8}#cmp{position:relative;height:min(64svh,640px);overflow:hidden;direction:ltr;touch-action:pan-y}#cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}#cmp .b{clip-path:inset(0 0 0 var(--p,50%))}
+#cmp::after{content:"";position:absolute;top:0;bottom:0;left:var(--p,50%);width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 12px #0007}
+#cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:2}#cmp em{position:absolute;bottom:14px;font-style:normal;font-weight:700;background:#07332ad9;color:#fff;padding:3px 16px;border-radius:99px;z-index:1}#knob{position:absolute;top:50%;left:var(--p,50%);width:54px;height:54px;margin:-27px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 4px 18px #0006;color:var(--em)}
+#cmp:focus-within #knob{outline:3px solid var(--em)}
+#nat{display:grid;gap:26px;padding-block:34px 60px}@media(min-width:820px){#nat{grid-template-columns:repeat(3,1fr)}#nat .f{grid-column:1/-1}}
+</style>
+<section class="view room" id="v-w6" style="padding-top:60px"><div id="cmp"><img data-i="heritage" alt="بيوت طينية نجدية ونخيل وقت الغروب"><img class="b" data-i="future" alt="أبراج حديثة وألواح شمسية وتوربينات رياح خلف بيت طيني"><em style="left:14px">إرثٌ بنوه</em><em style="right:14px">غدٌ نبنيه</em><span id="knob">↔</span><input type="range" id="rng" min="4" max="96" value="50" aria-label="اسحبي بين الإرث والغد"></div>
+<div class="orn after6"></div><div class="wrap" id="nat"><div class="f"><h2>وطنٌ نفخر به… وقيمٌ تليق بعزّه</h2><p class="lead" style="margin-top:10px">اسحبي الصورة بين الأمس والغد. الذي يصل بينهما أناسٌ أتقنوا عملهم وصانوا ما اؤتمنوا عليه، وأنتِ منهم.</p></div>
+<div><h3>ملكٌ للجميع</h3><p>الحديقة والحافلة ومقعد الفصل ملكيات عامة. المحافظة عليها محافظة على حق كل من يستخدمها بعدكِ.</p></div><div><h3>عملٌ متقن</h3><p>الإتقان أن تؤدي المهمة كما ينبغي، وإن لم يراجعها أحد. بهذا تُبنى الأوطان.</p></div><div><h3>نظامٌ نحترمه</h3><p>احترام الأنظمة والحقوق يجعل الفرصة عادلة، ويجعل الناس يثق بعضهم ببعض.</p></div>
+<p class="f lead">تقوم رؤية السعودية ٢٠٣٠ على ثلاثة محاور: مجتمع حيوي، واقتصاد مزدهر، ووطن طموح. ولا يكتمل مجتمع حيوي ولا وطن طموح إلا بأفراد يُوثق بهم، وهذا دوركِ من اليوم.</p></div></section>
+
+<style>
+#v-w7{background:#e6e2c9}#me{display:grid;gap:26px;padding-block:8px 44px}#pl{display:grid;gap:8px}#pl button,.chips button{background:#fffaf0;border-radius:12px;padding:10px 18px;text-align:start;border:2px solid #0000;line-height:1.6}#pl .sel,.chips .sel{border-color:var(--em);background:#d4e2d2;font-weight:700}
+#fin{display:grid;justify-items:center;align-content:center;gap:10px;text-align:center}#fp{width:230px;height:280px;padding:0;border-radius:110px;background:#fffaf0;box-shadow:0 12px 30px #55502b40;touch-action:manipulation;-webkit-user-select:none;user-select:none}#fp svg{width:170px;height:230px;margin:auto}#fp path{fill:none;stroke:#c9bf9b;stroke-width:6;stroke-linecap:round;transition:stroke .5s}#fp.on path{stroke:var(--em)}
+@media(min-width:820px){#me{grid-template-columns:1.3fr 1fr}}
+#fam{position:relative;background:var(--em);color:var(--iv)}#fam .wrap{display:grid;gap:22px;padding-block:40px 60px}#fam img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{color:var(--ink);padding:7px 16px}#famo{font-size:22px;font-weight:700;color:#f3d79f;line-height:1.7}
+@media(min-width:860px){#fam .wrap{grid-template-columns:1fr 1.2fr;align-items:center}}
+</style>
+<section class="view room" id="v-w7"><div class="wrap"><img class="deco pl1" data-i="c_plant" alt=""><h2>بصمتي وبصمة أسرتي</h2><p class="lead">النزاهة تبدأ منّا. اختاري سلوكًا واحدًا تقدرين عليه فعلًا، ثم ثبّتيه ببصمتكِ.</p><div id="me" style="margin-top:18px"><div id="pl"></div><div id="fin"><button id="fp" aria-label="المسي لوضع بصمتكِ"></button><p id="fpt" style="font-weight:600"></p></div></div></div>
+<div id="fam" class="orn"><div class="wrap"><div class="ph"><img data-i="family" alt="نبتة على نافذة بيت تطل على نخيل، وبجانبها دلة وتمر"><img class="deco" data-i="c_lantern" alt=""></div><div style="display:grid;gap:14px"><h2>قيمة نغرسها في بيتنا</h2><p>ركن اختياري لا يتجاوز دقيقة. اختاري مع والدتكِ أو والدكِ قيمة، ثم ممارسة يومية تسقيها.</p><div class="chips" id="fv"></div><div class="chips" id="fh"></div><p id="famo" role="status"></p></div></div></div></section>
+
+<style>
+#v-card{background:var(--dk);color:var(--iv)}#end{display:grid;gap:30px;padding-block:20px 60px;align-items:center}#end img{width:min(100%,430px);margin:auto;border-radius:10px;box-shadow:0 30px 60px #0008}#end .c{display:grid;gap:14px;justify-items:start}#nm{width:100%;max-width:360px;background:#fffaf0;color:var(--ink);border:0;border-radius:10px;padding:11px 16px;font-size:18px}.row{display:flex;gap:10px;flex-wrap:wrap}#res{display:flex;gap:26px;flex-wrap:wrap}#res b{display:block;font-size:34px;color:#f3d79f;line-height:1.3}
+@media(min-width:860px){#end{grid-template-columns:1fr 1fr}}
+@media print{body *{visibility:hidden}#cimg,#cimg *{visibility:visible}#cimg{position:fixed;inset:0;margin:auto!important;box-shadow:none!important;width:auto!important;height:96vh}}
+</style>
+<section class="view room" id="v-card"><div class="wrap" id="end"><div><img id="cimg" alt="بطاقة سفيرة النزاهة"></div><div class="c"><h2 id="ct"></h2><p id="cm"></p><div id="res"></div><ul id="left" style="display:grid;gap:8px;list-style:none;margin:0;padding:0"></ul><div id="own" class="c"><label for="nm">اسمكِ على البطاقة (اختياري، ولا يغادر جهازكِ)</label><input id="nm" maxlength="28" autocomplete="off"><div class="row"><button class="btn" id="save">حفظ البطاقة</button><button class="ghost" id="prn">طباعة</button></div><p id="sm" role="status" style="font-size:15px"></p></div><div class="row"><button class="ghost" data-go="map">أكملي التجول</button><button class="ghost" id="again">رحلة جديدة</button></div></div></div></section>
+<style>
+:root{--brass:linear-gradient(160deg,#f3dca8,#d4ad68 30%,#b98c45 55%,#e0bf80 78%,#a97c37);--naj:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='22'%3E%3Cg fill='%23c9a467'%3E%3Cpath d='M0 22 12 4l12 18zM24 22 36 4l12 18z'/%3E%3C/g%3E%3Cg fill='%2307332a'%3E%3Cpath d='M6 22l6-9 6 9zM30 22l6-9 6 9z'/%3E%3C/g%3E%3Cg fill='%239c2f20'%3E%3Cpath d='M24 14l5-8h-10zM0 14l5-8H-5zM48 14l5-8H43z'/%3E%3C/g%3E%3C/svg%3E")}
+main{overflow-x:clip}body{background:var(--iv) var(--x_paper)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:15}
+#shade{position:fixed;inset:-16vh -10% auto;height:150vh;background:var(--c_shadow) 50% 0/cover no-repeat;opacity:0;pointer-events:none;z-index:14;transform-origin:50% -20%;transition:opacity 1.2s;animation:sway 9s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-1.6deg) translateX(-8px)}to{transform:rotate(1.8deg) translateX(10px)}}
+body[data-v=map] #shade,body[data-v=w1] #shade,body[data-v=w7] #shade{opacity:.17}body[data-v=w6] #shade{opacity:.10}body[data-v=w5] #shade{opacity:.09}
+.btn{background:var(--brass);box-shadow:0 8px 18px #0004,inset 0 1px 0 #fff9,inset 0 -2px 3px #7a541c80;text-shadow:0 1px 0 #fff6}.btn:hover{background:var(--brass);filter:brightness(1.07)}.btn:active{transform:translateY(1px)}
+#bar{background:#07332a var(--x_marble);box-shadow:0 6px 20px #0005}#bar::after,.orn::before{content:"";position:absolute;inset:auto 0 -11px;height:11px;background:#07332a var(--naj) 50% 0/24px 11px repeat-x}
+#bar button{background:#ffffff12}#plan{background:#07332a var(--x_velvet);border:1px solid #c9a467}
+.orn{position:relative}.orn::before{inset:0 0 auto;height:22px;background-size:48px 22px;background-color:#07332a}
+.deco{pointer-events:none;-webkit-user-select:none;user-select:none}
+/* map */
+#v-map{background:#d9c39a var(--x_sand)}#mapbox{border:10px solid;border-image:var(--brass) 1;border-radius:0;box-shadow:0 30px 60px #4a361470,0 0 0 1px #7a5a26}
+#mapbox span{position:relative;background:#07332a;border:1px solid #c9a467;box-shadow:0 4px 12px #0005}#mapbox button:not(.v) span::before{content:"";position:absolute;inset:-5px;border-radius:99px;border:2px solid #f3d79f;animation:ring 2.6s ease-out infinite}#mapbox button:nth-of-type(2n) span::before{animation-delay:.9s}#mapbox button:nth-of-type(3n) span::before{animation-delay:1.7s}
+@keyframes ring{0%{opacity:.9;transform:scale(.94)}70%,100%{opacity:0;transform:scale(1.16,1.5)}}
+#side>h2,#side>p{position:relative}#steps button,#pl button{background:#fbf5e8 var(--x_paper);box-shadow:0 5px 14px #5b451c38,inset 0 0 0 1px #fff}
+#steps button{transition:transform .2s}#steps button:hover{transform:translateX(-6px)}#v-card #steps button,#left button{color:var(--ink)}
+/* wing 1 */
+#v-w1{position:relative;background:#efe6d4 var(--x_plaster);overflow:hidden;isolation:isolate}
+#v-w1::before{content:"";position:absolute;inset:60px 0 auto;height:26px;background:linear-gradient(#fffaf0,#d9cbb0 35%,#f6eedd 55%,#c9b892 90%,#0000);z-index:-1}
+.floor{position:absolute;inset:auto 0 0;height:168px;z-index:-1;overflow:hidden;perspective:420px;background:#8a6036}.floor::before{content:"";position:absolute;inset:0 -60% -120%;background:var(--x_parquet) 50% 0/300px;transform-origin:50% 0;transform:rotateX(58deg)}.floor::after{content:"";position:absolute;inset:0;background:linear-gradient(#f3ead8 0 13px,#c7b48e 13px 16px,#2a180a8c 17px,#2a180a1f 50%,#2a180a70)}
+#wall{align-items:flex-end;padding:20px max(8vw,24px) 34px;gap:clamp(26px,5vw,70px)}#wall>button,#wall>.eng{margin-bottom:clamp(84px,12vh,160px)!important;margin-top:0!important}#wall>button:nth-of-type(odd){margin-bottom:clamp(100px,15vh,200px)!important}
+#wall>.deco{width:var(--w);scroll-snap-align:none;margin-inline:calc(var(--w)*-.18);max-width:none;z-index:1}
+#wall button{position:relative}#wall button::before{content:"";position:absolute;left:50%;top:-74px;width:190%;height:calc(100% + 60px);transform:translateX(-50%);background:radial-gradient(60% 78% at 50% 12%,#fff3cfd9,#fff3cf00 72%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);z-index:-1;opacity:.75}
+#wall button::after{content:"";position:absolute;left:50%;top:-40px;width:46px;height:11px;margin-left:-23px;border-radius:6px 6px 3px 3px;background:var(--brass);box-shadow:0 3px 5px #0005,0 9px 14px #fff0b8}
+.fr{border-width:15px;border-image:linear-gradient(135deg,#f3dca8,#a57a3a 18%,#e8cd95 34%,#8c652c 52%,#dcbc80 70%,#7a5623 86%,#e6cb94) 1;box-shadow:0 30px 34px -12px #3a2a12a0,0 4px 10px #3a2a1260,inset 0 0 0 5px #fbf5e8,inset 0 0 0 6px #0004}
+#wall span{background:var(--brass);color:#2a1c08;border-radius:3px;padding:2px 22px;box-shadow:0 3px 7px #0005,inset 0 1px 0 #fff9;font-size:16px}#wall .s span{background:var(--em);color:#f6e4bf}#wall .s span::after{content:" ✓"}
+#wall .eng{background:#fbf5e8 var(--x_paper);padding:26px 26px 22px;box-shadow:0 18px 30px -10px #3a2a1280,inset 0 0 0 1px #c9a467,inset 0 0 0 6px #fbf5e8,inset 0 0 0 7px #c9a46790}
+.nav{position:relative;padding-bottom:22px}#wall{padding-block:14px 26px}@media(min-width:900px) and (max-height:820px){#wall>button{width:calc(var(--w)*.84)}#wall>.deco{zoom:.84}}.nav .ghost{background:#fbf5e8 var(--x_paper);border-color:#c9a467;box-shadow:0 5px 12px #0005}.nav b{background:#07332ae0;color:#fff;border-radius:99px;padding:6px 16px;font-size:15px}
+.flip{background:#d8c8a6 var(--x_plaster)}.flip p{background:#0c4a38 var(--x_velvet);box-shadow:inset 0 0 0 1px #c9a467,inset 0 0 0 8px #0c4a38,inset 0 0 0 9px #c9a46790}#art .in{background:#f8f1e2 var(--x_paper)}
+/* wing 2 */
+#v-w2{background:#0c4a38 var(--x_velvet)}#mos{gap:12px;padding-inline:12px;margin-bottom:28px}#mos button{box-shadow:0 14px 26px #0007;outline:1px solid #c9a46799;outline-offset:-9px}#mos button::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#fff0 42%,#fff5 50%,#fff0 58%);transform:translateX(-110%);transition:transform .9s}#mos button:hover::after{transform:translateX(110%)}
+#dig{background:#f5ecd8 var(--x_paper);padding-top:70px}#dig .deco{width:min(290px,64%);margin:14px auto 0}#pho .in{background:#07332a var(--x_velvet)}
+/* wing 3 */
+#v-w3{background:#241510}#v-w3>img{height:min(70svh,680px);animation:push 16s ease-in-out infinite alternate;transform-origin:50% 35%}@keyframes push{to{transform:scale(1.07)}}
+#sit{background:linear-gradient(#41201aee,#26110deb),var(--x_velvet);box-shadow:0 24px 50px #000a,inset 0 0 0 1px #c9a46766}#ops button{background:#fbf3e4 var(--x_paper);box-shadow:0 5px 12px #0006,inset 0 0 0 1px #fff}#ops button:hover:not(:disabled){background:#fff var(--x_paper)}#ops button:disabled{background:#ffffff1a;box-shadow:none}#ops button.ok{background:var(--brass)}
+/* wing 4 */
+#v-w4{background:#062b23 var(--x_marble)}#v-w4::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 34%,#0000,#041d17d9 90%);pointer-events:none}#v-w4{position:relative;overflow:clip}#v-w4>.wrap{position:relative}
+#vault::after{content:"";position:absolute;left:50%;top:44%;width:130%;aspect-ratio:1;margin:-65% 0 0 -65%;background:repeating-conic-gradient(#ffe3a000 0 7deg,#ffe3a038 10deg,#ffe3a000 14deg);-webkit-mask:radial-gradient(#000 8%,#0000 60%);mask:radial-gradient(#000 8%,#0000 60%);opacity:0;transition:opacity 1.6s .5s}#vault.op::after{opacity:1;animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+#keys button{background:#0a3b2f var(--x_velvet);box-shadow:0 12px 22px #0008,inset 0 0 0 1px #c9a46759;border-color:#c9a467;padding-top:14px}#keys img{width:112px;height:auto;filter:brightness(0) opacity(.42);transition:filter .8s,transform .4s;transform-origin:20% 50%}#keys button:hover img{transform:rotate(-7deg)}#keys .g{background:#134f3d var(--x_velvet);color:#fff;box-shadow:0 12px 22px #0008,inset 0 0 0 2px #e0bf80}#keys .g img{filter:drop-shadow(0 5px 6px #0009);animation:hang 3.4s ease-in-out infinite alternate}@keyframes hang{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+#puz{background:#f8f1e2 var(--x_paper);box-shadow:0 26px 50px #000a,inset 0 0 0 1px #c9a467,inset 0 0 0 7px #f8f1e2,inset 0 0 0 8px #c9a46780}.op{box-shadow:0 4px 9px #5b451c30}.op.ok{background:var(--brass)}
+#spot{border:8px solid;border-image:var(--brass) 1;border-radius:0;box-shadow:0 12px 24px #0005}
+/* wing 5 */
+#v-w5{background:#f3ead8 var(--x_plaster)}#isl{position:relative}#isl .pic{position:relative;overflow:hidden}#isl .pic img{width:100%;height:56svh;object-fit:cover;object-position:50% 42%}#isl .pic::after{content:"";position:absolute;inset:0;background:radial-gradient(34% 22% at 50% 74%,#ffc76a66,#ffc76a00),radial-gradient(20% 16% at 50% 44%,#ffc76a5c,#ffc76a00);animation:flick 3.1s infinite}@keyframes flick{0%,100%{opacity:.65}18%{opacity:1}34%{opacity:.72}52%{opacity:.95}71%{opacity:.6}86%{opacity:.9}}
+#isl article{background:#fbf5e8 var(--x_paper);margin-top:18px;padding:24px clamp(18px,3vw,32px);border:0!important;box-shadow:0 12px 26px -8px #5b451c60,inset 0 0 0 1px #c9a467,inset 0 0 0 7px #fbf5e8,inset 0 0 0 8px #c9a46770}
+@media(min-width:900px){#isl .pic{height:calc(100svh - 60px);position:sticky;top:60px}#isl .pic img{height:100%}}
+/* wing 6 */
+#v-w6{background:#ecd3a4 var(--x_sand)}#nat h3{display:inline-block;border-bottom:3px solid #9c2f20;margin-bottom:8px}#nat{padding-top:56px}.after6{height:22px}
+#cmp::before{content:"";position:absolute;inset:0;background:radial-gradient(40% 55% at 30% 30%,#0003,#0000 70%),radial-gradient(34% 45% at 78% 40%,#0003,#0000 70%);background-size:220% 100%;animation:cloud 38s linear infinite;z-index:1;pointer-events:none}@keyframes cloud{to{background-position:-220% 0}}
+/* wing 7 */
+#v-w7{background:#e9e0c8 var(--x_plaster)}#pl .sel,.chips .sel{background:#cfe0cf var(--x_paper)}#pl button{background:#fbf5e8 var(--x_paper)}
+#fp{position:relative;width:258px;height:326px;border-radius:14px;background:#fbf5e8 var(--x_paper);box-shadow:0 20px 34px -8px #5b451c80,inset 0 0 0 1px #c9a467,inset 0 0 0 8px #fbf5e8,inset 0 0 0 9px #c9a46770;overflow:hidden}
+#fp i{position:absolute;inset:24px 26px;-webkit-mask:var(--fp) 50%/contain no-repeat;mask:var(--fp) 50%/contain no-repeat;background:#8f835f}#fp .a{opacity:.26}#fp .b{background:radial-gradient(circle at 45% 40%,#0f5d46,#083a2d 75%);clip-path:circle(0 at 50% 46%)}#fp.on .b{clip-path:circle(80% at 50% 46%);transition:clip-path 1.15s cubic-bezier(.2,.7,.2,1)}
+#fp::after{content:"";position:absolute;inset:0 8px auto;height:64px;background:linear-gradient(#e0bf8000,#e0bf8070 92%,#fff3cf 96%,#e0bf8000);opacity:0}#fp.rdy::after{opacity:1;animation:scan 2.6s ease-in-out infinite alternate}@keyframes scan{from{transform:translateY(-30px)}to{transform:translateY(275px)}}#fp:active{transform:scale(.985)}
+#fam{background:#0c4a38 var(--x_velvet)}#fam .wrap{padding-top:64px}#fam .ph{position:relative}#fam .ph>img:first-child{border-radius:0;border:10px solid;border-image:var(--brass) 1;box-shadow:0 20px 36px #0008}#fam .ph .deco{position:absolute;width:44%;right:-5%;bottom:-13%;aspect-ratio:auto;filter:drop-shadow(0 10px 12px #0007)}.chips button{background:#fbf5e8 var(--x_paper);box-shadow:0 4px 10px #0005}
+#v-card{background:#07332a var(--x_marble)}#nm{background:#fffaf0 var(--x_paper);box-shadow:inset 0 2px 5px #0003}
+#cimg{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s}
+@media(min-width:900px){#v-w7 .wrap>.pl1{position:absolute;left:0;top:70px;width:210px}#v-w7>.wrap{position:relative}}
+@media(max-width:899px){.pl1{display:none}}
+@media(max-width:600px){.floor{height:150px}#wall>.deco{margin-inline:calc(var(--w)*-.12)}#mapbox{border-width:6px}}
+</style>
+
+</main>
+<div id="shade" aria-hidden="true"></div><canvas id="fx" aria-hidden="true"></canvas>
+<script>{
+const IMG={"tomap": "img/tomap.webp", "corridor": "img/corridor.webp", "spot": "img/spot.webp", "chest0": "img/chest0.webp", "chest1": "img/chest1.webp", "niche": "img/niche.webp", "heritage": "img/heritage.webp", "future": "img/future.webp", "family": "img/family.webp", "sidq": "img/sidq.webp", "amana": "img/amana.webp", "adl": "img/adl.webp", "masuliya": "img/masuliya.webp", "shafafiya": "img/shafafiya.webp", "huquq": "img/huquq.webp", "exam": "img/exam.webp", "wallet": "img/wallet.webp", "school": "img/school.webp", "tablet": "img/tablet.webp", "project": "img/project.webp", "scales": "img/scales.webp", "c_plant": "img/c_plant.webp", "c_palm": "img/c_palm.webp", "c_sofa": "img/c_sofa.webp", "c_vase": "img/c_vase.webp", "c_lantern": "img/c_lantern.webp", "c_dallah": "img/c_dallah.webp", "c_rope": "img/c_rope.webp", "c_books": "img/c_books.webp", "c_key": "img/c_key.webp", "fp": "img/fp.webp", "x_paper": "img/x_paper.webp", "x_velvet": "img/x_velvet.webp"},HOT={"spot": {"exam": [53.1, 50.3], "note": [81.4, 54.7], "bottle": [12.9, 15.7], "case": [86.4, 24.3], "clock": [13.7, 47.2], "eraser": [10.1, 71.8]}, "map": {"w1": [69.0, 74.8], "w2": [31.0, 74.8], "w3": [67.6, 56.1], "w4": [32.4, 56.1], "w5": [66.5, 39.9], "w6": [33.5, 39.9], "w7": [50.0, 25.7], "gate": [50.0, 85.1]}};
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]),mix=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,KEY='nazahati-v1',NEW=()=>({v:{},p:{},f:{},d:{},k:{},pl:-1,fp:0,fv:-1,fh:-1});
+let S=NEW(),cur='home',snd=false,ac;try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+$$('[data-i]').forEach(i=>i.src=IMG[i.dataset.i]);
+const tone=(...f)=>{if(!snd)return;try{ac=ac||new AudioContext();ac.resume();f.forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.12;o.type='sine';o.frequency.value=h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.13,t+.02);g.gain.exponentialRampToValueAtTime(.0005,t+.9);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1)})}catch(e){}};
+$('#snd').onclick=()=>{snd=!snd;$('#snd').setAttribute('aria-pressed',snd);tone(523,659)};
+const N={w1:'بوابة القيم',w2:'النزاهة في حياتنا',w3:'لحظة قرار',w4:'شفرة النزاهة',w5:'النزاهة في الإسلام',w6:'النزاهة وعز الوطن',w7:'بصمتي وبصمة أسرتي'},O=['w7','w5','w6','w3','w4','w1','w2'];
+const decN=()=>Object.values(S.d).filter(x=>x.ok).length,keyN=()=>Object.keys(S.k).length,all=()=>decN()==6&&keyN()==4&&S.fp;
+
+// dust in the light, and gold sparks on success
+const fx=$('#fx'),fc=fx.getContext('2d');let mo=[],sp=[],fw=0,fh=0,run=0;const DK={home:1,w2:1,w3:1,w4:1,card:1};
+const fit=()=>{const d=Math.min(devicePixelRatio||1,1.5);fw=innerWidth;fh=innerHeight;fx.width=fw*d;fx.height=fh*d;fc.setTransform(d,0,0,d,0,0)};fit();addEventListener('resize',fit);
+for(let i=0;i<34;i++)mo.push({x:Math.random(),y:Math.random(),z:.4+Math.random(),p:Math.random()*6});
+const burst=(x,y,n,up)=>{if(calm)return;for(let i=0;i<n;i++){const a=up?-Math.PI/2+(Math.random()-.5)*1.5:Math.random()*6.283,v=(up?5:2)+Math.random()*5;sp.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1.5,l:1,r:2+Math.random()*4,a:Math.random()*6})}};
+const tick=t=>{requestAnimationFrame(tick);if(document.hidden||(run^=1)&&!sp.length)return;fc.clearRect(0,0,fw,fh);const dk=DK[cur];
+ for(const m of mo){m.y-=.00035*m.z;m.x+=Math.sin(t/2600+m.p)*.00028;if(m.y<-.02){m.y=1.02;m.x=Math.random()}const a=(.25+.35*Math.sin(t/900+m.p))*(dk?.95:.55);if(a<=0)continue;fc.globalAlpha=a;fc.fillStyle=dk?'#ffe7b0':'#b98c45';fc.beginPath();fc.arc(m.x*fw,m.y*fh,m.z*1.5,0,7);fc.fill()}
+ sp=sp.filter(s=>(s.l-=.016)>0);for(const s of sp){s.x+=s.vx;s.y+=s.vy;s.vy+=.16;s.vx*=.985;s.a+=.2;fc.globalAlpha=Math.min(1,s.l*2);fc.fillStyle=s.r>4?'#f7dfa6':'#d4ad68';fc.save();fc.translate(s.x,s.y);fc.rotate(s.a);fc.scale(1,Math.abs(Math.cos(s.a))*.8+.2);fc.fillRect(-s.r/2,-s.r/2,s.r,s.r);fc.restore()}fc.globalAlpha=1};if(!calm)requestAnimationFrame(tick);
+// navigation
+const D={};
+const go=(v,push=true)=>{if(!$('#v-'+v))v='home';cur=v;document.body.dataset.v=v;$$('dialog[open]').forEach(d=>d.close());$$('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));$('#bar').classList.toggle('on',v!='home');$('#plan').hidden=true;$('#mini').setAttribute('aria-expanded',false);$('#back').hidden=v=='map';
+ $('#where').textContent=N[v]||(v=='map'?'خريطة المعرض':'المحطة الختامية');if(N[v]){S.v[v]=1;save()}if(push){try{location.hash=v}catch(e){}}scrollTo(0,0);mini();if(D[v])D[v]()};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1)||'home';if(h!=cur)go(h,false)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go);if(e.target.matches('dialog')||e.target.closest('.x'))e.target.closest('dialog').close();if(!e.target.closest('#plan,#mini'))$('#plan').hidden=true});
+const mini=()=>{const c=k=>(S.v[k]?'v ':'')+(cur==k?'c':'');$('#mini').innerHTML=O.map(k=>`<i class="${c(k)}"></i>`).join('');$('#plan').innerHTML=`<p>زرتِ ${ar(Object.keys(S.v).length)} من ${ar(7)} أجنحة</p><div>`+O.map(k=>`<button data-go="${k}" class="${c(k)}">${N[k]}</button>`).join('')+'</div>'};
+$('#mini').onclick=()=>{const p=$('#plan');p.hidden=!p.hidden;$('#mini').setAttribute('aria-expanded',!p.hidden)};$('#back').onclick=()=>go('map');
+
+// entrance
+const hm=$('#v-home'),dk=$('#dark');let touched=0;const lit=(x,y)=>{dk.style.setProperty('--x',x+'px');dk.style.setProperty('--y',y+'px')};
+const hi=hm.querySelector('img');hm.addEventListener('pointermove',e=>{if(!calm&&!hm.classList.contains('go'))hi.style.translate=`${(innerWidth/2-e.clientX)*.018}px ${(innerHeight/2-e.clientY)*.012}px`;touched=1;lit(e.clientX,e.clientY)});hm.addEventListener('pointerdown',e=>{touched=1;lit(e.clientX,e.clientY)});
+const idle=t=>{if(!touched&&cur=='home'){lit(innerWidth*(.5+.3*Math.sin(t/1700)),innerHeight*(.3+.12*Math.sin(t/1100)));requestAnimationFrame(idle)}};if(!calm)requestAnimationFrame(idle);
+let tm;$('#start').onclick=e=>{e.stopPropagation();if(calm)return go('map');tone(392,523,659,784);hm.classList.add('go');const f=()=>{clearTimeout(tm);hm.removeEventListener('click',f);if(cur=='home')go('map');setTimeout(()=>hm.classList.remove('go'),300)};tm=setTimeout(f,3600);setTimeout(()=>hm.addEventListener('click',f),400)};
+
+// map
+$('#mapbox').insertAdjacentHTML('beforeend',Object.keys(N).map(k=>`<button data-go="${k}" class="${k}" style="left:${HOT.map[k][0]+(k=='w7'?0:HOT.map[k][0]>50?1.5:-1.5)}%;top:${HOT.map[k][1]}%"><span>${N[k]}</span></button>`).join(''));
+const STP=()=>[['w3','لحظة قرار',decN()?`${ar(decN())} من ${ar(6)} مواقف`:'ستة مواقف قصيرة',decN()==6],['w4','شفرة النزاهة',keyN()?`${ar(keyN())} من ${ar(4)} مفاتيح`:'أربعة مفاتيح وصندوق',keyN()==4],['w7','بصمتي',S.fp?'ثبّتِّ بصمتكِ':'سلوك واحد وبصمة',!!S.fp]];
+const stp=()=>STP().map(([k,a,b,d])=>`<li><button data-go="${k}" class="${d?'d':''}"><i>${d?'✓':''}</i><span><b>${a}</b><small>${b}</small></span></button></li>`).join('');
+D.map=()=>{$$('#mapbox button').forEach(b=>b.classList.toggle('v',!!S.v[b.dataset.go]));$('#steps').innerHTML=stp();$('#tocard').textContent=all()?'استلمي بطاقة سفيرة النزاهة':'بطاقة سفيرة النزاهة'};$('#tocard').onclick=()=>go('card');
+
+// wing 1
+const ART=[['sidq','الصدق','أن يطابق قولكِ ما حدث فعلًا.','نسيتِ حل الواجب، فقلتِ لمعلمتكِ: «نسيته»، دون اختلاق عذر.','الصدق أساس الثقة.',250],['amana','الأمانة','حفظ ما اؤتمنتِ عليه من مال أو سرّ أو عمل.','أعارتكِ زميلتكِ كتابها، فأعدتِه في موعده كما استلمتِه.','الأمانة لا تحتاج إلى رقيب.',215],['adl','العدل','إعطاء كل ذي حق حقه دون محاباة.','وزّعتِ مهام المجموعة بالتساوي، وإن كانت إحداهن صديقتكِ المقرّبة.','ما لا تستحقينه لا تأخذينه.',265],['masuliya','المسؤولية','أن تؤدي ما عليكِ وتتحملي نتيجة اختياركِ.','انسكب العصير على الطاولة بسببكِ، فبادرتِ إلى تنظيفها.','النزاهة تبدأ من التفاصيل الصغيرة.',225],['shafafiya','الشفافية','وضوحٌ لا يخفي ما يحق للآخرين معرفته.','أوضحتِ لمعلمتكِ الجزء الذي ساعدكِ فيه غيركِ.','قيمنا تُعرف بأفعالنا.',255],['huquq','احترام الحقوق','صون ما يخص غيركِ من مال وجهد وخصوصية.','استأذنتِ زميلتكِ قبل تصوير دفترها.','الحقوق أمانة، والمحافظة عليها مسؤولية.',220]];
+const DEC=[['c_palm',330],['c_rope',330],0,['c_sofa',430],['c_plant',210],['c_rope',330]];const wall=$('#wall'),IT=()=>[...wall.children].filter(x=>!x.matches('.deco'));wall.innerHTML=`<p class="eng">النزاهة أن تختاري الصواب ولو لم يركِ أحد.<small>النزاهة التزام الصدق والأمانة والعدل، والابتعاد عن الغش واستغلال المسؤولية لتحقيق منفعة غير مستحقة.</small></p>`+ART.map((a,i)=>(DEC[i]?`<img class="deco" style="--w:${DEC[i][1]}px" src="${IMG[DEC[i][0]]}" alt="">`:'')+`<button data-a="${i}" style="--w:${a[5]}px"><img class="fr" src="${IMG[a[0]]}" alt="لوحة ${a[1]}"><span>${a[1]}</span></button>`).join('')+`<img class="deco" style="--w:190px" src="${IMG.c_vase}" alt=""><p class="eng">نجاحٌ بنزاهة خيرٌ من تفوقٍ بالغش.</p><img class="deco" style="--w:330px" src="${IMG.c_palm}" alt="">`;
+let wi=0;const tilt=()=>{const m=wall.getBoundingClientRect(),c=m.left+m.width/2;let best=1e9;IT().forEach((x,i)=>{const r=x.offsetLeft+x.offsetWidth/2-wall.scrollLeft+m.left-wall.offsetLeft,o=(r-c)/m.width;if(Math.abs(o)<best){best=Math.abs(o);wi=i}if(!calm&&x.tagName=='BUTTON')x.style.transform=`rotateY(${Math.max(-1,Math.min(1,o))*-34}deg) translateZ(${-Math.min(1,Math.abs(o))*90}px)`});$('#wc').textContent=(n=>n?`اكتشفتِ ${ar(n)} من ${ar(6)}`:'ست عبارات مخفية')(Object.keys(S.p).length);$('#wp').disabled=wi==0;$('#wn').disabled=wi==7};
+let rq;wall.onscroll=()=>{cancelAnimationFrame(rq);rq=requestAnimationFrame(tilt)};addEventListener('resize',()=>cur=='w1'&&tilt());
+const step=d=>{const x=IT()[Math.max(0,Math.min(7,wi+d))];wall.scrollBy({left:x.offsetLeft+x.offsetWidth/2-wall.offsetLeft-wall.scrollLeft-wall.clientWidth/2,behavior:calm?'auto':'smooth'})};
+$('#wn').onclick=()=>step(1);$('#wp').onclick=()=>step(-1);wall.onkeydown=e=>{if(e.key=='ArrowLeft'){e.preventDefault();step(1)}if(e.key=='ArrowRight'){e.preventDefault();step(-1)}};
+const seen=()=>$$('#wall button').forEach((b,i)=>b.classList.toggle('s',!!S.p[i]));D.w1=()=>{seen();tilt()};
+const art=$('#art');wall.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.a,a=ART[i];art.querySelector('.flip').classList.remove('f');art.querySelector('.flip img').src=IMG[a[0]];art.querySelector('.flip p').textContent=a[4];art.querySelector('h2').textContent=a[1];art.querySelector('.m').textContent=a[2];art.querySelector('.e').textContent='مثال: '+a[3];$('#fl').textContent='اقلبي اللوحة';art.showModal();
+ $('#fl').onclick=()=>{const f=art.querySelector('.flip').classList.toggle('f');$('#fl').textContent=f?'أعيدي اللوحة':'اقلبي اللوحة';if(f){S.p[i]=1;save();tone(659,880);const q=art.querySelector('.flip').getBoundingClientRect();burst(q.left+q.width/2,q.top+q.height/2,24);seen();tilt()}}};
+
+// wing 2
+const PH=[['exam','النزاهة الأكاديمية','خرجت المعلمة دقيقة أثناء الاختبار، وكانت ورقة زميلتكِ مكشوفة أمامكِ.','ما الذي تغيّر حين خرجت المعلمة: الأسئلة أم قيمكِ؟','الدرجة تقيس ما تعلمتِه. وحين تؤخذ من ورقة غيركِ، لا تعرفين أنتِ ولا معلمتكِ ما تحتاجين إلى مراجعته.'],['wallet','الأمانة','محفظة على الأرض قرب بوابة المدرسة، وفيها بطاقة ومال، ولا أحد حولكِ.','لو كانت محفظة والدتكِ، ماذا تتمنين ممن يجدها؟','سلّميها كما هي إلى إدارة المدرسة، دون تفتيشها أو تصوير ما فيها. بذلك يُحفظ المال وتطمئن صاحبته.'],['school','المسؤولية','كتبت إحدى الطالبات على طاولة جديدة، وقالت: ليست ملكًا لأحد.','من صاحبة الطاولة فعلًا؟','هي لكِ اليوم، ولمن تجلس مكانكِ العام القادم. المرافق العامة ملك للجميع، وصونها من الأمانة.'],['tablet','احترام الملكية الفكرية','وجدتِ بحثًا جاهزًا يطابق موضوعكِ، ولم يبقَ على التسليم إلا ساعة.','ما الفرق بين أن تستفيدي من البحث وأن تنسخيه؟','الاستفادة أن تقرئي وتفهمي وتكتبي بأسلوبكِ، ثم تذكري المصدر. والنسخ أن تنسبي إلى نفسكِ جهدًا لم تبذليه.'],['scales','العدل','اختلفت صديقتكِ مع طالبة أخرى، وطُلب رأيكِ، وكانت صديقتكِ هي المخطئة.','أيهما أبقى: رضا صديقتكِ الآن أم ثقتها بإنصافكِ دائمًا؟','العدل لا يلغي الصداقة. يمكنكِ قول الحق بلطف وعلى انفراد، دون أن تظلمي أحدًا.'],['project','حفظ حقوق الآخرين','نجح مشروع المجموعة، ونُسب الفضل كله إلى من قدّمته أمام الصف.','كيف تنصفين من عملت ولم تظهر؟','دقيقة واحدة تكفي لذكر أسماء المشاركات وأدوارهن، وتحفظ جهدًا بُذل في أيام.']];
+$('#mos').innerHTML=PH.map((p,i)=>`<button data-p="${i}"><img src="${IMG[p[0]]}" alt=""><span>${p[1]}</span></button>`).join('');
+const ph=$('#pho'),phs=()=>$$('#mos button').forEach((b,i)=>b.classList.toggle('s',!!S.f[i]));D.w2=phs;
+$('#mos').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.p,p=PH[i],q=s=>ph.querySelector(s);q('img').src=IMG[p[0]];q('img').alt=p[1];q('h3').textContent=p[1];q('.st').textContent=p[2];q('.qq').textContent=p[3];q('.an').textContent=p[4];q('.an').hidden=true;$('#an').hidden=false;ph.showModal();ph.scrollTop=0;$('#an').onclick=()=>{q('.an').hidden=false;$('#an').hidden=true;S.f[i]=1;save();phs();tone(587,784);q('.an').scrollIntoView({block:'nearest'})}};
+
+// wing 3: first option of each is the soundest
+const DE=[['وصلت إليكِ إجابات اختبار الغد في مجموعة الصف.','العدل',[['لا أفتح الملف، وأخبر المعلمة بأن الإجابات متداولة.','حفظتِ حقكِ وحق زميلاتكِ في اختبار عادل، وأتحتِ للمعلمة أن تعالج الأمر.'],['أحذف الملف وأخرج من المجموعة بهدوء.','امتناعكِ موقف طيب، لكن الإجابات ما زالت متداولة. من يستطيع معالجة ذلك؟'],['أنهي مذاكرتي أولًا، ثم أراجع الإجابات للتأكد فقط.','حتى بعد المذاكرة، اطلعتِ على ما لم يُتح للجميع، فلن تقيس النتيجة ما تعرفينه حقًا.'],['أنبّه المجموعة إلى أن هذا غش، وأكتفي بذلك.','كلمتكِ شجاعة، لكن الاختبار ما زال مكشوفًا. بقيت خطوة.']]],
+['وجدتِ خمسين ريالًا في ساحة المدرسة، والساحة خالية.','الأمانة',[['أسلّمها إلى إدارة المدرسة، وأذكر أين وجدتها.','هكذا تجد صاحبة المال من تسأله، ويُحفظ حقها حتى تستلمه.'],['أسأل القريبات مني: لمن هذه الخمسون؟','نيتكِ إعادتها، لكن إعلان المبلغ قد يجعل غير صاحبته يطلبه. ابحثي عن طريق أضمن.'],['أضعها في صندوق التبرعات بنية الأجر عن صاحبتها.','التبرع جميل حين يكون من مالكِ. وهذا المال قد تعود صاحبته بحثًا عنه.'],['أتركها مكانها، فقد تعود صاحبتها إليها.','لم تأخذي ما ليس لكِ، وهذا حسن. غير أن تركها قد يضيّعها.']]],
+['أنجزت زميلتكِ معظم المشروع الجماعي، ثم سألت المعلمة: كيف وزّعتن العمل؟','الصدق',[['أوضح ما أنجزته كل واحدة، وأن دوري كان أقل.','قول الحقيقة عن دوركِ أنصف زميلتكِ، وزاد ثقة المعلمة بكِ.'],['أقول: عملنا معًا، فنحن فريق واحد.','روح الفريق جميلة، لكن العبارة أخفت جهدًا يستحق أن يُذكر.'],['أترك الإجابة لزميلتي حتى لا أحرجها.','قد تتحرج من الحديث عن نفسها، فيضيع حقها. أنتِ من يستطيع إنصافها.'],['أجيب إجابة عامة، ثم أشكرها بعد الحصة.','الشكر لطيف، والإنصاف أن تعرف المعلمة أيضًا.']]],
+['استخدمتِ الذكاء الاصطناعي في إعداد مهمة مدرسية، ولم تسألكِ المعلمة عن ذلك.','الشفافية',[['أراجع الناتج وأكتبه بفهمي، وأوضح كيف استعنت به.','جمعتِ بين الفهم والوضوح. الأداة ساعدتكِ، والعمل بقي عملكِ.'],['أعيد صياغة الناتج بكلماتي، ثم أسلّمه.','الصياغة تغيّر الكلمات ولا توضّح مصدر الأفكار. ما الذي يحق لمعلمتكِ معرفته؟'],['أتأكد من صحة معلوماته، ثم أسلّمه كما هو.','التحقق خطوة مهمة، لكن صحة المعلومات لا تجعل العمل عملكِ.'],['أخبر المعلمة إن سألتني عن ذلك.','لن تكذبي إن سُئلتِ. والشفافية أن تبادري بما يهم غيركِ معرفته.']]],
+['حصلتِ على درجة أعلى مما تستحقين بسبب خطأ في التصحيح.','النزاهة',[['أعرض الورقة على المعلمة، وأشير إلى موضع الخطأ.','اخترتِ الحقيقة على درجة لا تخصكِ. هذا موقف لا يُنسى.'],['أسكت هذه المرة، فقد ضاعت مني درجات من قبل.','الخطأ السابق لا يصلحه خطأ جديد. وإن ظُلمتِ في درجة، فالمراجعة حقكِ أيضًا.'],['أنتظر، فإن انتبهت المعلمة أخبرتها أنني لاحظت.','الصدق الذي ينتظر من يكشفه يصل متأخرًا. ماذا لو بادرتِ؟'],['أسأل زميلاتي: هل تكرر الخطأ في أوراقهن؟','قد يبيّن ذلك حجم الخطأ، لكنه لا يصحّح ورقتكِ.']]],
+['أتلفتِ مجهرًا في المختبر دون قصد، ولم يركِ أحد.','المسؤولية',[['أخبر المعلمة بما حدث، وأسأل كيف أساعد.','الخطأ غير المقصود يحدث للجميع، والاعتراف به هو ما يميزكِ.'],['أعيده إلى مكانه، وأضع عليه ورقة: معطّل.','نبّهتِ غيركِ، وهذا حسن. لكن الورقة لا تقول ما حدث ولا كيف يُصلح.'],['أحاول إصلاحه بنفسي، فإن لم أنجح أخبرتها.','رغبتكِ في الإصلاح مسؤولة، لكن المحاولة دون معرفة قد تزيد التلف أو تؤذيكِ.'],['أخبر صديقتي بما حدث، وأطلب رأيها.','المشورة مفيدة، والخطوة التي تصلح الأمر هي إخبار المسؤولة عنه.']]]];
+let di=0;const PT=()=>Object.values(S.d).reduce((a,x)=>a+(x.ok?(x.t==1?10:5):0),0);
+const dots=()=>$('#dots').innerHTML=DE.map((_,i)=>`<i class="${S.d[i]?.ok?'d':i==di?'c':''}"></i>`).join('');
+const sit=()=>{dots();const q=DE[di],st=S.d[di]&&!S.d[di].ok?S.d[di]:(S.d[di]={t:0,ok:0});
+ $('#sit').innerHTML=`<div class="ln"><span>الموقف ${ar(di+1)} من ${ar(6)}</span><b>${PT()?ar(PT())+' نقطة':''}</b></div><p class="s">${q[0]}</p><div id="ops">${mix([0,1,2,3]).map(i=>`<button data-o="${i}">${q[2][i][0]}</button>`).join('')}</div><div id="fb" role="status" hidden></div><div class="ln" id="nx" hidden></div>`;
+ $('#ops').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const i=+b.dataset.o,f=$('#fb');st.t++;f.hidden=false;
+  if(i){b.disabled=true;f.innerHTML=`${q[2][i][1]} <b>جرّبي اختيارًا آخر.</b>`;tone(330)}
+  else{st.ok=1;save();const bx=b.getBoundingClientRect();burst(bx.left+bx.width/2,bx.top+bx.height/2,26);$$('#ops button').forEach(x=>x.disabled=true);b.classList.add('ok');f.innerHTML=`<b>${q[1]}:</b> ${q[2][0][1]}`;tone(523,659,784);dots();$('#sit .ln b').textContent=ar(PT())+' نقطة';$('#nx').hidden=false;$('#nx').innerHTML=`<button class="btn">${decN()==6?'انتهت المواقف':'الموقف التالي'}</button>`;$('#nx button').onclick=()=>{let n=DE.findIndex((_,k)=>!S.d[k]?.ok);if(n<0)fin3();else{di=n;sit()}scrollTo(0,0)}}
+  f.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})}};
+const fin3=()=>{di=-1;dots();const a=Object.values(S.d).filter(x=>x.t==1).length;$('#sit').innerHTML=`<p class="s">${ar(PT())} نقطة من ${ar(60)}</p><p>${a>=5?'قراراتكِ واضحة حتى حين لا يراكِ أحد.':a>=3?'اخترتِ الصواب من أول مرة في أكثر المواقف، وفكّرتِ في بقيتها حتى وصلتِ.':'أعدتِ التفكير حتى وصلتِ إلى الاختيار الأصوب، وهذه هي الشجاعة نفسها.'} أصبتِ من أول اختيار في ${ar(a)} من ${ar(6)} مواقف.</p><div class="ln"><button class="btn" data-go="w4">إلى شفرة النزاهة</button><button class="ghost" id="re3">إعادة المحاولة</button></div>`;$('#re3').onclick=()=>{S.d={};save();di=0;sit()}};
+D.w3=()=>{di=DE.findIndex((_,k)=>!S.d[k]?.ok);di<0?fin3():sit()};
+
+// wing 4
+const KS='<img src="'+IMG.c_key+'" alt="">',KN=[['m','مفتاح الصدق','طابقي'],['s','مفتاح الأمانة','اكتشفي'],['o','مفتاح العدل','رتّبي'],['r','مفتاح المسؤولية','حلّي اللغز']];
+const puz=$('#puz');let opened=false;
+D.w4=(stay)=>{const n=keyN();$('#keys').innerHTML=KN.map(([k,a,b])=>`<button data-k="${k}" class="${S.k[k]?'g':''}">${KS}<b>${a}</b><small>${S.k[k]?'معكِ الآن':b}</small></button>`).join('');$('#vault').classList.toggle('op',n==4);$('#gold').hidden=n<4;$('#w4t').textContent=n==4?'اجتمعت المفاتيح الأربعة، وانفتح الصندوق.':n?`معكِ ${n==1?'مفتاح واحد':n==2?'مفتاحان':ar(3)+' مفاتيح'}. اختاري اللغز التالي.`:'أربعة ألغاز قصيرة، وكل لغز يمنحكِ مفتاحًا. ابدئي بأي مفتاح يعجبكِ.';if(stay!==1)puz.hidden=true};
+const win=(k,t)=>{S.k[k]=1;save();D.w4(1);const q=puz.getBoundingClientRect();burst(q.left+q.width/2,Math.min(innerHeight*.6,q.top+90),40);tone(523,659,784,1047);const f=keyN()==4;puz.insertAdjacentHTML('beforeend',`<button class="btn" style="justify-self:start">${f?'افتحي الصندوق':'خذي المفتاح'}</button>`);const b=puz.lastElementChild;puz.querySelector('.m').textContent=t;b.onclick=()=>{puz.hidden=true;$('#v-w4').scrollIntoView();if(f){tone(392,523,659,784,1047);[300,800,1400].forEach(t=>setTimeout(()=>{const q=$('#vault').getBoundingClientRect();burst(q.left+q.width/2,q.top+q.height*.46,70,1)},t))}};b.scrollIntoView({block:'nearest'})};
+const shell=(t,d,h)=>{puz.hidden=false;puz.innerHTML=`<h3>${t}</h3><p>${d}</p>${h}<p class="m" role="status"></p>`;puz.scrollIntoView({block:'start',behavior:calm?'auto':'smooth'})},msg=t=>puz.querySelector('.m').textContent=t;
+const PZ={m(){const P=[['الصدق','اعترفتِ بأنكِ نسيتِ الموعد'],['الأمانة','أعدتِ القلم الذي استعرتِه'],['العدل','استمعتِ إلى الطرفين قبل أن تحكمي'],['المسؤولية','أنهيتِ دوركِ في المشروع في وقته']];let a=null,n=0;
+ shell('لكل قيمة فعلٌ يشهد لها','المسي قيمة، ثم المسي السلوك الذي يعبّر عنها.',`<div class="two2"><div>${P.map((p,i)=>`<button class="op" data-l="${i}">${p[0]}</button>`).join('')}</div><div>${mix([0,1,2,3]).map(i=>`<button class="op" data-r="${i}">${P[i][1]}</button>`).join('')}</div></div>`);
+ puz.querySelector('.two2').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;if(b.dataset.l){puz.querySelectorAll('[data-l]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');a=b;msg('والآن السلوك المناسب.')}else if(!a)msg('ابدئي بالقيمة أولًا.');else if(b.dataset.r==a.dataset.l){[a,b].forEach(x=>{x.classList.remove('sel');x.classList.add('ok');x.disabled=true});a=null;tone(659);if(++n==4)win('m','أحسنتِ. القيم تُعرف بالأفعال.');else msg('مطابقة صحيحة.')}else{msg('قريب، لكن قيمة أخرى تصف هذا السلوك بدقة أكبر.');tone(330)}}},
+s(){const T={exam:[30,40,'ورقة الاختبار في مكانها الصحيح.'],bottle:[14,24,'قارورة ماء مسموح بها، ولا تخفي شيئًا.'],case:[14,26,'المقلمة أداة عادية. انظري إلى ما حولها.'],clock:[13,15,'الساعة تساعد على تنظيم الوقت.'],eraser:[13,13,'ممحاة عادية.'],note:[15,17]};
+ shell('شيء واحد لا ينتمي إلى اختبار نزيه','تأملي مكتب الاختبار، والمسي ما لا ينبغي أن يكون عليه.',`<div id="spot"><img src="${IMG.spot}" alt="مكتب عليه ورقة اختبار وأدوات مدرسية">${Object.keys(T).map((k,i)=>`<button data-s="${k}" aria-label="الغرض ${ar(i+1)}" style="left:${HOT.spot[k][0]}%;top:${HOT.spot[k][1]}%;width:${T[k][0]}%;height:${T[k][1]}%;${k=='exam'?'border-radius:4px':''}"></button>`).join('')}</div>`);
+ let ok=0;$('#spot').onclick=e=>{if(ok)return;const b=e.target.closest('button');if(!b)return msg('لا شيء هنا. قرّبي نظركِ إلى الأدوات.');const k=b.dataset.s;if(k=='note'){ok=1;b.classList.add('n');win('s','وجدتِها: ورقة ملخص مخفية بجانب المقلمة. الأمانة أن يكون الجواب جوابكِ.')}else{msg(T[k][2]);tone(330)}}},
+o(){const P=['أستمع إلى الطرفين دون مقاطعة','أتحقق مما حدث قبل أن أحكم','أقول رأيي بإنصاف ولطف','أساعد على الصلح بينهما'];let q=[];const pool=mix([0,1,2,3]);
+ shell('اختلفت زميلتان على قلم، وطلبتا رأيكِ','المسي الخطوات بالترتيب الذي تتصرفين به. ولإرجاع خطوة، المسيها في القائمة المرقمة.','<div class="ord"><div id="pool" style="display:grid;gap:8px;align-content:start"></div><div id="slots"></div></div>');
+ const dr=()=>{$('#pool').innerHTML=pool.map(i=>`<button class="op" data-i="${i}" ${q.includes(i)?'disabled style="opacity:.3"':''}>${P[i]}</button>`).join('');$('#slots').innerHTML=[0,1,2,3].map(i=>`<button data-x="${i}"><b>${ar(i+1)}</b><span>${q[i]!=null?P[q[i]]:''}</span></button>`).join('')};dr();let dn=0;
+ $('#pool').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled||dn)return;q.push(+b.dataset.i);tone(494);dr();if(q.length==4){if(q.every((v,i)=>v==i)){dn=1;win('o','ترتيب منصف: سمعتِ، ثم تحققتِ، ثم قلتِ، ثم أصلحتِ.')}else{const f=q.findIndex((v,i)=>v!=i);msg(`الخطوات حتى الرقم ${ar(f)||'٠'} سليمة. أعيدي النظر فيما بعدها.`.replace('الخطوات حتى الرقم ٠ سليمة. أعيدي النظر فيما بعدها.','ما أول شيء تحتاجينه قبل أن تكوّني رأيًا؟'));q=q.slice(0,f);tone(330);dr()}}};
+ $('#slots').onclick=e=>{const b=e.target.closest('button');if(b&&!dn&&q[+b.dataset.x]!=null){q.splice(+b.dataset.x,1);dr()}}},
+r(){const P=[['الاعتراف بالخطأ',''],['كتمان السر','كتمان السر أمانة، لكنه لا يبدأ بكلمة «أنا».'],['طلب المساعدة','قريب، لكن المساعدة لا تصلح ما لم يُعرف بعد.'],['تقديم النصيحة','النصيحة لغيركِ، وهذا اللغز عنكِ أنتِ.']];
+ shell('من أنا؟','أبدأ بكلمة «أنا»، وأنتهي بإصلاح. أثقل لحظاتي أولها، وأخفّها ما يأتي بعدها.',`<div style="display:grid;gap:8px">${mix([0,1,2,3]).map(i=>`<button class="op" data-i="${i}">${P[i][0]}</button>`).join('')}</div>`);
+ let ok=0;puz.querySelector('div').onclick=e=>{const b=e.target.closest('button');if(!b||ok||b.disabled)return;if(+b.dataset.i){b.disabled=true;b.style.opacity=.45;msg(P[+b.dataset.i][1]);tone(330)}else{ok=1;b.classList.add('ok');win('r','«أنا أخطأت، وسأصلح». هذه هي المسؤولية كاملة.')}}}};
+$('#keys').onclick=e=>{const b=e.target.closest('button');if(b)PZ[b.dataset.k]()};
+
+// wing 6
+const rg=$('#rng'),rr=()=>$('#cmp').style.setProperty('--p',rg.value+'%');rg.oninput=rr;rg.style.direction='ltr';rr();
+
+// wing 7
+const PL=['أسلّم عملي أنا، ولو كان أقل كمالًا.','أعترف بخطئي قبل أن يُسأل عنه.','أعيد ما أستعيره في وقته وكما كان.','أذكر المصدر في كل بحث أكتبه.','أستأذن قبل أن أنشر صورة غيري.','أحافظ على مرافق مدرستي كأنها في بيتي.'];
+$('#fp').innerHTML='<i class="a"></i><i class="b"></i>';
+const pl=()=>{$('#pl').innerHTML=PL.map((t,i)=>`<button data-i="${i}" class="${S.pl==i?'sel':''}" aria-pressed="${S.pl==i}">${t}</button>`).join('');$('#fp').classList.toggle('on',!!S.fp);$('#fp').classList.toggle('rdy',S.pl>=0&&!S.fp);$('#fpt').textContent=S.fp?'هذه بصمتكِ. الموقف القادم لكِ.':S.pl<0?'اختاري سلوكًا أولًا':'المسي لتضعي بصمتكِ'};
+$('#pl').onclick=e=>{const b=e.target.closest('button');if(b){S.pl=+b.dataset.i;S.fp=0;save();pl();tone(587)}};
+$('#fp').onclick=()=>{if(S.pl<0)return;if(!S.fp){S.fp=1;save();const q=$('#fp').getBoundingClientRect();setTimeout(()=>burst(q.left+q.width/2,q.top+q.height/2,46),500);tone(392,587,784);pl();if(all())$('#fpt').innerHTML='هذه بصمتكِ. <button class="btn" data-go="card">استلمي بطاقتكِ</button>'}};
+const FV=['الصدق','الأمانة','العدل','المسؤولية'],FH=[['نبدأ عشاءنا بموقف صادق من يومنا','نقول «أخطأت» دون خوف'],['نعيد كل شيء استعرناه إلى مكانه','نحفظ أسرار البيت داخل البيت'],['نتبادل الأدوار في أعمال المنزل','نسمع الجميع قبل أي قرار'],['لكل منا مهمة يومية ينهيها بنفسه','نطفئ ما لا نحتاجه من أنوار']];
+const fam=()=>{$('#fv').innerHTML=FV.map((t,i)=>`<button data-i="${i}" class="${S.fv==i?'sel':''}">${t}</button>`).join('');$('#fh').innerHTML=S.fv<0?'':FH[S.fv].map((t,i)=>`<button data-i="${i}" class="${S.fh==i?'sel':''}">${t}</button>`).join('');$('#famo').textContent=S.fh<0?'':`نغرس ${FV[S.fv]} في بيتنا: ${FH[S.fv][S.fh]}.`};
+$('#fv').onclick=e=>{const b=e.target.closest('button');if(b){S.fv=+b.dataset.i;S.fh=-1;save();fam()}};$('#fh').onclick=e=>{const b=e.target.closest('button');if(b){S.fh=+b.dataset.i;save();fam();tone(523,784)}};D.w7=()=>{pl();fam()};
+
+// card
+const cv=document.createElement('canvas');cv.width=1080;cv.height=1440;const FF='"Segoe UI","Plex Ar",Tahoma,sans-serif';
+const pics={},pic=n=>pics[n]||(pics[n]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(document.createElement('canvas'));i.src=IMG[n]}));const star=(c,x,y,r)=>{c.beginPath();for(let i=0;i<16;i++){const a=Math.PI*i/8,q=i%2?r*.765:r;c.lineTo(x+q*Math.cos(a),y+q*Math.sin(a))}c.closePath()};
+const draw=async name=>{try{await Promise.all(['700 60px "Plex Ar"','400 40px "Plex Ar"'].map(f=>document.fonts.load(f,'نزاهة')))}catch(e){}const c=cv.getContext('2d');c.setTransform(1,0,0,1,0,0);c.fillStyle='#0c4a38';c.fillRect(0,0,1080,1440);const[tx,tp,tf]=await Promise.all(['x_velvet','x_paper','fp'].map(pic));const pat=(i,x=0)=>{const p=c.createPattern(i,'repeat');return p};c.fillStyle=pat(tx);c.fillRect(0,0,1080,1440);
+ c.strokeStyle='#c9a46733';c.lineWidth=2;for(let y=0;y<=1440;y+=90)for(let x=0;x<=1080;x+=90){star(c,x,y,44);c.stroke()}
+ const g=c.createLinearGradient(0,0,1080,1440);g.addColorStop(0,'#f0d9a8');g.addColorStop(.5,'#b48a48');g.addColorStop(1,'#ecd09a');const A=(x,y,w,t)=>{const r=w/2;c.beginPath();c.moveTo(x-r,y);c.lineTo(x-r,t+r*1.1);c.bezierCurveTo(x-r,t+r*.35,x-r*.35,t+r*.1,x,t);c.bezierCurveTo(x+r*.35,t+r*.1,x+r,t+r*.35,x+r,t+r*1.1);c.lineTo(x+r,y);c.closePath()};
+ A(540,1370,900,70);c.fillStyle=g;c.fill();A(540,1356,872,86);c.fillStyle=pat(tp);c.fill();c.lineWidth=2;c.strokeStyle='#c9a467';A(540,1338,836,106);c.stroke();
+ {const o=document.createElement('canvas');o.width=240;o.height=304;const q=o.getContext('2d');q.drawImage(tf,0,0,240,304);q.globalCompositeOperation='source-in';const h=q.createLinearGradient(0,0,240,304);h.addColorStop(0,'#0f5d46');h.addColorStop(1,'#07332a');q.fillStyle=h;q.fillRect(0,0,240,304);c.drawImage(o,420,150)}
+ c.direction='rtl';c.textAlign='center';const T=(t,y,s,w,col,mx=760)=>{c.fillStyle=col;do{c.font=`${w} ${s}px ${FF}`}while(c.measureText(t).width>mx&&--s>20);c.fillText(t,540,y)};
+ T('نزاهتي… هويتي',500,38,400,'#80602a');T('سفيرة النزاهة',605,98,700,'#0c4a38');T(name||'ــــــــــــــــــ',745,66,700,'#1d2b25');T('اختارت الصواب حين لا يراها أحد،',840,36,400,'#1d2b25');T('وجمعت مفاتيح الصدق والأمانة والعدل والمسؤولية.',892,36,400,'#1d2b25');
+ c.fillStyle='#0c4a38';c.beginPath();c.roundRect(180,950,720,150,20);c.fill();T('بصمتي',1000,30,400,'#f0d9a8');T(S.pl<0?'':PL[S.pl],1058,38,700,'#ffffff',670);
+ T('المتوسطة الثالثة والسبعون – جدة',1180,32,700,'#1d2b25');T('إعداد وتنفيذ: المعلمة دلال صلاح',1228,30,400,'#1d2b25');T('بطاقة تشجيعية رمزية، وليست شهادة رسمية',1306,25,400,'#6b5a38');$('#cimg').src=cv.toDataURL('image/png')};
+$('#cimg').onpointermove=e=>{const q=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty('--ry',((e.clientX-q.left)/q.width-.5)*14+'deg');e.currentTarget.style.setProperty('--rx',-((e.clientY-q.top)/q.height-.5)*10+'deg')};$('#cimg').onpointerleave=e=>{e.currentTarget.style.setProperty('--ry','0deg');e.currentTarget.style.setProperty('--rx','0deg')};let nt;$('#nm').oninput=e=>{clearTimeout(nt);nt=setTimeout(()=>draw(e.target.value.trim()),250)};
+let dl=null;if(window.claude?.use)claude.use('downloads').then(d=>{dl=d}).catch(()=>{});const framed=!!window.claude;$('#prn').hidden=framed;$('#prn').onclick=()=>print();
+$('#save').onclick=async()=>{const m=t=>$('#sm').textContent=t,long='اضغطي مطولًا على صورة البطاقة (أو بالزر الأيمن في الحاسب)، ثم اختاري حفظ الصورة.';await draw($('#nm').value.trim());const b=await new Promise(r=>cv.toBlob(r,'image/png'));const n='سفيرة-النزاهة.png';if(dl){try{await dl.save({filename:n,data:b});m('حُفظت البطاقة. يمكنكِ طباعتها من صور جهازكِ.')}catch(e){m(long)}}else if(framed)m(long);else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click();m('حُفظت البطاقة في جهازكِ.')}};
+D.card=()=>{const ok=all();$('#own').hidden=!ok;$('#cimg').style.filter=ok?'':'brightness(.45) blur(5px)';$('#ct').textContent=ok?'أنتِ سفيرة النزاهة':'بطاقتكِ تنتظركِ';$('#cm').textContent=ok?'وصلتِ باختياراتكِ أنتِ. اكتبي اسمكِ إن أحببتِ، واحتفظي بالبطاقة.':'أكملي المحطات الثلاث لتنكشف البطاقة. ولا ترتيب مطلوب.';$('#left').innerHTML=ok?'':stp();$('#left').id='left';
+ const a=Object.values(S.d).filter(x=>x.ok&&x.t==1).length;$('#res').innerHTML=ok?`<span><b>${ar(PT())}</b>نقطة في لحظة قرار</span><span><b>${ar(a)} من ${ar(6)}</b>قرارات صائبة من أول مرة</span><span><b>${ar(Object.keys(S.v).length)} من ${ar(7)}</b>أجنحة زرتِها</span>`:'';draw($('#nm').value.trim());if(ok)tone(523,659,784,1047)};
+$('#again').onclick=()=>{S=NEW();save();$('#nm').value='';go('home')};
+const h=location.hash.slice(1);if(h&&$('#v-'+h))go(h,false);else{document.body.dataset.v='home';mini()}
+}</script></body></html>
